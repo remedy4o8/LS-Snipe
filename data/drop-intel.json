@@ -1,157 +1,168 @@
 {
-  "scraped_at": "2026-11-17T16:41:51.989Z",
+  "scraped_at": "2026-12-04T04:58:56.052Z",
   "drops": [
     {
       "name": "Coming Soon",
-      "date": "2026-11-12",
+      "date": "2026-12-08",
       "time_local": "9am",
       "timezone": "PT",
       "drop_hour": 9,
       "drop_min": 0,
       "items": [
         {
-          "name": "Aurora Ombré",
-          "type": "Drop Shoulder Sweater",
-          "full": "Aurora Ombré Drop Shoulder Sweater"
+          "name": "Enchanted Arendelle",
+          "type": "Zippy",
+          "full": "Enchanted Arendelle Zippy"
         },
         {
-          "name": "Aurora Ombré",
-          "type": "Sweater Beanie",
-          "full": "Aurora Ombré Sweater Beanie"
+          "name": "Enchanted Arendelle",
+          "type": "Two-Piece Pajama Set",
+          "full": "Enchanted Arendelle Two-Piece Pajama Set"
         },
         {
-          "name": "Aurora Ombré",
-          "type": "Women's Drop Shoulder Sweater",
-          "full": "Aurora Ombré Women's Drop Shoulder Sweater"
+          "name": "Princess Elsa",
+          "type": "Dress",
+          "full": "Princess Elsa Dress"
         },
         {
-          "name": "Snowflake Tile",
-          "type": "Flutter Twirl Dress",
-          "full": "Snowflake Tile Flutter Twirl Dress"
+          "name": "Princess Elsa",
+          "type": "Dress with Bodysuit",
+          "full": "Princess Elsa Dress with Bodysuit"
         },
         {
-          "name": "Snowflake Tile",
-          "type": "Flutter Twirl Dress with Bodysuit",
-          "full": "Snowflake Tile Flutter Twirl Dress with Bodysuit"
+          "name": "Princess Anna",
+          "type": "Dress",
+          "full": "Princess Anna Dress"
         },
         {
-          "name": "Teddy Brown",
-          "type": "Paneled Crewneck",
-          "full": "Teddy Brown Paneled Crewneck"
+          "name": "Princess Anna",
+          "type": "Dress with Bodysuit",
+          "full": "Princess Anna Dress with Bodysuit"
         },
         {
-          "name": "Teddy Brown",
-          "type": "Paneled Jogger",
-          "full": "Teddy Brown Paneled Jogger"
-        },
-        {
-          "name": "Amber Oak Stripe",
-          "type": "Fold Over Beanie",
-          "full": "Amber Oak Stripe Fold Over Beanie"
-        },
-        {
-          "name": "Canyon Camo",
-          "type": "Fleece Pullover",
-          "full": "Canyon Camo Fleece Pullover"
-        },
-        {
-          "name": "Skate & Sparkle",
-          "type": "Bow Back Skater Dress",
-          "full": "Skate & Sparkle Bow Back Skater Dress"
-        },
-        {
-          "name": "Skate & Sparkle",
-          "type": "Bow Back Skater Dress with Bodysuit",
-          "full": "Skate & Sparkle Bow Back Skater Dress with Bodysuit"
-        },
-        {
-          "name": "Skate & Sparkle",
-          "type": "Flutter Tee",
-          "full": "Skate & Sparkle Flutter Tee"
-        },
-        {
-          "name": "Skate & Sparkle",
-          "type": "Legging",
-          "full": "Skate & Sparkle Legging"
-        },
-        {
-          "name": "Radiant Pink",
-          "type": "Puff Vest",
-          "full": "Radiant Pink Puff Vest"
-        },
-        {
-          "name": "Pale Dawn",
-          "type": "Sherpa Jacket",
-          "full": "Pale Dawn Sherpa Jacket"
-        },
-        {
-          "name": "Canyon Camo",
-          "type": "Relaxed Tee",
-          "full": "Canyon Camo Relaxed Tee"
-        },
-        {
-          "name": "Chill Wooly",
-          "type": "Crewneck Sweatshirt",
-          "full": "Chill Wooly Crewneck Sweatshirt"
-        },
-        {
-          "name": "Classic Navy",
-          "type": "Puff Vest",
-          "full": "Classic Navy Puff Vest"
-        },
-        {
-          "name": "Wooly Wander",
-          "type": "Henley Tee",
-          "full": "Wooly Wander Henley Tee"
-        },
-        {
-          "name": "Aurora Stripe",
-          "type": "Flutter Tee",
-          "full": "Aurora Stripe Flutter Tee"
-        },
-        {
-          "name": "Snowflake",
-          "type": "Tutu Legging",
-          "full": "Snowflake Tutu Legging"
-        },
-        {
-          "name": "Misty Lavender",
-          "type": "Sweater Legging",
-          "full": "Misty Lavender Sweater Legging"
-        },
-        {
-          "name": "Snowflake",
-          "type": "Drop Shoulder Crewneck",
-          "full": "Snowflake Drop Shoulder Crewneck"
-        },
-        {
-          "name": "Mauve Rose",
-          "type": "Ruffle Hoodie",
-          "full": "Mauve Rose Ruffle Hoodie"
-        },
-        {
-          "name": "Mauve Rose",
-          "type": "Ruffle Jogger",
-          "full": "Mauve Rose Ruffle Jogger"
-        },
-        {
-          "name": "Mauve Rose",
-          "type": "Ruffle Romper",
-          "full": "Mauve Rose Ruffle Romper"
-        },
-        {
-          "name": "Pale Dawn",
+          "name": "Olaf",
           "type": "Sherpa Romper",
-          "full": "Pale Dawn Sherpa Romper"
+          "full": "Olaf Sherpa Romper"
         },
         {
-          "name": "Wooly Wander",
-          "type": "Jogger Set",
-          "full": "Wooly Wander Jogger Set"
+          "name": "Shimmer Snow",
+          "type": "Double Flutter Tee",
+          "full": "Shimmer Snow Double Flutter Tee"
+        },
+        {
+          "name": "Frosted Snowflake",
+          "type": "Bubble Tutu Skort",
+          "full": "Frosted Snowflake Bubble Tutu Skort"
+        },
+        {
+          "name": "Ice Magic",
+          "type": "Peplum Jacket",
+          "full": "Ice Magic Peplum Jacket"
+        },
+        {
+          "name": "Enchanted Arendelle",
+          "type": "Double Flutter Tee",
+          "full": "Enchanted Arendelle Double Flutter Tee"
+        },
+        {
+          "name": "Enchanted Arendelle",
+          "type": "Flutter Bodysuit",
+          "full": "Enchanted Arendelle Flutter Bodysuit"
+        },
+        {
+          "name": "Frozen Sisters",
+          "type": "Flutter Crewneck",
+          "full": "Frozen Sisters Flutter Crewneck"
+        },
+        {
+          "name": "Lavender Frost",
+          "type": "Ribbed Flare Pant",
+          "full": "Lavender Frost Ribbed Flare Pant"
+        },
+        {
+          "name": "Enchanted Arendelle",
+          "type": "Puff Sleeve Skater Dress",
+          "full": "Enchanted Arendelle Puff Sleeve Skater Dress"
+        },
+        {
+          "name": "Enchanted Arendelle",
+          "type": "Puff Sleeve Skater Dress with Bodysuit",
+          "full": "Enchanted Arendelle Puff Sleeve Skater Dress with Bodysuit"
+        },
+        {
+          "name": "Enchanted Arendelle",
+          "type": "Women's Pajama Top",
+          "full": "Enchanted Arendelle Women's Pajama Top"
+        },
+        {
+          "name": "Enchanted Arendelle",
+          "type": "Women's Pajama Pants",
+          "full": "Enchanted Arendelle Women's Pajama Pants"
+        },
+        {
+          "name": "Enchanted Arendelle",
+          "type": "Men's Pajama Pants",
+          "full": "Enchanted Arendelle Men's Pajama Pants"
+        },
+        {
+          "name": "Enchanted Arendelle",
+          "type": "Large Cloud Blanket®",
+          "full": "Enchanted Arendelle Large Cloud Blanket®"
+        },
+        {
+          "name": "Enchanted Arendelle",
+          "type": "Fitted Crib Sheet",
+          "full": "Enchanted Arendelle Fitted Crib Sheet"
+        },
+        {
+          "name": "Enchanted Arendelle",
+          "type": "Twin Sheet Set",
+          "full": "Enchanted Arendelle Twin Sheet Set"
+        },
+        {
+          "name": "Enchanted Arendelle",
+          "type": "Swaddle & Luxe Bow Headband Set",
+          "full": "Enchanted Arendelle Swaddle & Luxe Bow Headband Set"
+        },
+        {
+          "name": "Enchanted Arendelle",
+          "type": "Luxe Bow Headband",
+          "full": "Enchanted Arendelle Luxe Bow Headband"
+        },
+        {
+          "name": "Princess Anna",
+          "type": "Lovey",
+          "full": "Princess Anna Lovey"
+        },
+        {
+          "name": "Princess Elsa",
+          "type": "Lovey",
+          "full": "Princess Elsa Lovey"
         }
       ],
-      "snipe_targets": [],
-      "raw_item_count": 28,
+      "snipe_targets": [
+        {
+          "keyword": "enchanted arendelle zippy",
+          "priority": "NORMAL"
+        },
+        {
+          "keyword": "enchanted arendelle two-piece pajama set",
+          "priority": "NORMAL"
+        },
+        {
+          "keyword": "enchanted arendelle large cloud blanket®",
+          "priority": "HIGH"
+        },
+        {
+          "keyword": "princess anna lovey",
+          "priority": "MEDIUM"
+        },
+        {
+          "keyword": "princess elsa lovey",
+          "priority": "MEDIUM"
+        }
+      ],
+      "raw_item_count": 26,
       "parse_strategy": "found"
     }
   ]
