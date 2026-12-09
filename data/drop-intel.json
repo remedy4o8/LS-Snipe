@@ -1,168 +1,127 @@
 {
-  "scraped_at": "2026-12-08T01:20:45.722Z",
+  "scraped_at": "2026-12-09T09:53:46.541Z",
   "drops": [
     {
       "name": "Coming Soon",
-      "date": "2026-12-08",
+      "date": "2026-12-10",
       "time_local": "9am",
       "timezone": "PT",
       "drop_hour": 9,
       "drop_min": 0,
       "items": [
         {
-          "name": "Enchanted Arendelle",
-          "type": "Zippy",
-          "full": "Enchanted Arendelle Zippy"
+          "name": "Cosmic Dream",
+          "type": "Skater Dress",
+          "full": "Cosmic Dream Skater Dress"
         },
         {
-          "name": "Enchanted Arendelle",
-          "type": "Two-Piece Pajama Set",
-          "full": "Enchanted Arendelle Two-Piece Pajama Set"
+          "name": "Dino Spikes",
+          "type": "Overall Tee Set",
+          "full": "Dino Spikes Overall Tee Set"
         },
         {
-          "name": "Princess Elsa",
-          "type": "Dress",
-          "full": "Princess Elsa Dress"
+          "name": "Sketched Stars",
+          "type": "Crewneck Sweatshirt",
+          "full": "Sketched Stars Crewneck Sweatshirt"
         },
         {
-          "name": "Princess Elsa",
-          "type": "Dress with Bodysuit",
-          "full": "Princess Elsa Dress with Bodysuit"
+          "name": "Sketched Stars",
+          "type": "Jogger",
+          "full": "Sketched Stars Jogger"
         },
         {
-          "name": "Princess Anna",
-          "type": "Dress",
-          "full": "Princess Anna Dress"
-        },
-        {
-          "name": "Princess Anna",
-          "type": "Dress with Bodysuit",
-          "full": "Princess Anna Dress with Bodysuit"
-        },
-        {
-          "name": "Olaf",
-          "type": "Sherpa Romper",
-          "full": "Olaf Sherpa Romper"
-        },
-        {
-          "name": "Shimmer Snow",
-          "type": "Double Flutter Tee",
-          "full": "Shimmer Snow Double Flutter Tee"
-        },
-        {
-          "name": "Frosted Snowflake",
-          "type": "Bubble Tutu Skort",
-          "full": "Frosted Snowflake Bubble Tutu Skort"
-        },
-        {
-          "name": "Ice Magic",
-          "type": "Peplum Jacket",
-          "full": "Ice Magic Peplum Jacket"
-        },
-        {
-          "name": "Enchanted Arendelle",
-          "type": "Double Flutter Tee",
-          "full": "Enchanted Arendelle Double Flutter Tee"
-        },
-        {
-          "name": "Enchanted Arendelle",
-          "type": "Flutter Bodysuit",
-          "full": "Enchanted Arendelle Flutter Bodysuit"
-        },
-        {
-          "name": "Frozen Sisters",
+          "name": "Cosmic Dream",
           "type": "Flutter Crewneck",
-          "full": "Frozen Sisters Flutter Crewneck"
+          "full": "Cosmic Dream Flutter Crewneck"
         },
         {
-          "name": "Lavender Frost",
-          "type": "Ribbed Flare Pant",
-          "full": "Lavender Frost Ribbed Flare Pant"
+          "name": "Midnight Cobalt",
+          "type": "Wide Leg Pants",
+          "full": "Midnight Cobalt Wide Leg Pants"
         },
         {
-          "name": "Enchanted Arendelle",
-          "type": "Puff Sleeve Skater Dress",
-          "full": "Enchanted Arendelle Puff Sleeve Skater Dress"
+          "name": "Dream Chaser",
+          "type": "Drop Shoulder Crewneck",
+          "full": "Dream Chaser Drop Shoulder Crewneck"
         },
         {
-          "name": "Enchanted Arendelle",
-          "type": "Puff Sleeve Skater Dress with Bodysuit",
-          "full": "Enchanted Arendelle Puff Sleeve Skater Dress with Bodysuit"
+          "name": "Cosmic Dream",
+          "type": "Legging",
+          "full": "Cosmic Dream Legging"
         },
         {
-          "name": "Enchanted Arendelle",
-          "type": "Women's Pajama Top",
-          "full": "Enchanted Arendelle Women's Pajama Top"
+          "name": "To The Moon",
+          "type": "Relaxed Tee",
+          "full": "To The Moon Relaxed Tee"
         },
         {
-          "name": "Enchanted Arendelle",
-          "type": "Women's Pajama Pants",
-          "full": "Enchanted Arendelle Women's Pajama Pants"
+          "name": "Frosted Sky",
+          "type": "Waffle Raglan Tee",
+          "full": "Frosted Sky Waffle Raglan Tee"
         },
         {
-          "name": "Enchanted Arendelle",
-          "type": "Men's Pajama Pants",
-          "full": "Enchanted Arendelle Men's Pajama Pants"
+          "name": "Peachy Pop",
+          "type": "Waffle Peplum Top",
+          "full": "Peachy Pop Waffle Peplum Top"
         },
         {
-          "name": "Enchanted Arendelle",
-          "type": "Large Cloud Blanket®",
-          "full": "Enchanted Arendelle Large Cloud Blanket®"
+          "name": "Stellar Garden Floral",
+          "type": "Drop Shoulder Crewneck",
+          "full": "Stellar Garden Floral Drop Shoulder Crewneck"
         },
         {
-          "name": "Enchanted Arendelle",
-          "type": "Fitted Crib Sheet",
-          "full": "Enchanted Arendelle Fitted Crib Sheet"
+          "name": "Stellar Garden",
+          "type": "Legging",
+          "full": "Stellar Garden Legging"
         },
         {
-          "name": "Enchanted Arendelle",
-          "type": "Twin Sheet Set",
-          "full": "Enchanted Arendelle Twin Sheet Set"
+          "name": "Midnight Plaid",
+          "type": "Shacket",
+          "full": "Midnight Plaid Shacket"
         },
         {
-          "name": "Enchanted Arendelle",
-          "type": "Swaddle & Luxe Bow Headband Set",
-          "full": "Enchanted Arendelle Swaddle & Luxe Bow Headband Set"
+          "name": "Stellar Garden",
+          "type": "Twirl Dress",
+          "full": "Stellar Garden Twirl Dress"
         },
         {
-          "name": "Enchanted Arendelle",
-          "type": "Luxe Bow Headband",
-          "full": "Enchanted Arendelle Luxe Bow Headband"
+          "name": "Stellar Garden",
+          "type": "Twirl Dress with Bodysuit",
+          "full": "Stellar Garden Twirl Dress with Bodysuit"
         },
         {
-          "name": "Princess Anna",
-          "type": "Lovey",
-          "full": "Princess Anna Lovey"
+          "name": "Far Out",
+          "type": "Crewneck Sweatshirt",
+          "full": "Far Out Crewneck Sweatshirt"
         },
         {
-          "name": "Princess Elsa",
-          "type": "Lovey",
-          "full": "Princess Elsa Lovey"
+          "name": "Astrosaurus",
+          "type": "Relaxed Tee",
+          "full": "Astrosaurus Relaxed Tee"
+        },
+        {
+          "name": "Electric Stripe",
+          "type": "Henley Tee",
+          "full": "Electric Stripe Henley Tee"
+        },
+        {
+          "name": "Sketched Stars",
+          "type": "Easy Jogger Set",
+          "full": "Sketched Stars Easy Jogger Set"
+        },
+        {
+          "name": "Stellar Garden",
+          "type": "3 Pack Girl's Brief Underwear",
+          "full": "Stellar Garden 3 Pack Girl's Brief Underwear"
+        },
+        {
+          "name": "Far Out",
+          "type": "3 Pack Boy's Boxer Brief Underwear",
+          "full": "Far Out 3 Pack Boy's Boxer Brief Underwear"
         }
       ],
-      "snipe_targets": [
-        {
-          "keyword": "enchanted arendelle zippy",
-          "priority": "NORMAL"
-        },
-        {
-          "keyword": "enchanted arendelle two-piece pajama set",
-          "priority": "NORMAL"
-        },
-        {
-          "keyword": "enchanted arendelle large cloud blanket®",
-          "priority": "HIGH"
-        },
-        {
-          "keyword": "princess anna lovey",
-          "priority": "MEDIUM"
-        },
-        {
-          "keyword": "princess elsa lovey",
-          "priority": "MEDIUM"
-        }
-      ],
-      "raw_item_count": 26,
+      "snipe_targets": [],
+      "raw_item_count": 22,
       "parse_strategy": "found"
     }
   ]
