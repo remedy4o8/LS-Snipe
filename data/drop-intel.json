@@ -1,127 +1,117 @@
 {
-  "scraped_at": "2026-12-10T15:03:26.444Z",
+  "scraped_at": "2026-12-11T07:55:47.458Z",
   "drops": [
     {
       "name": "Coming Soon",
-      "date": "2026-12-10",
+      "date": "2026-12-13",
       "time_local": "9am",
       "timezone": "PT",
       "drop_hour": 9,
       "drop_min": 0,
       "items": [
         {
-          "name": "Cosmic Dream",
-          "type": "Skater Dress",
-          "full": "Cosmic Dream Skater Dress"
+          "name": "Lunaluxe® Winterweight Washed Blue",
+          "type": "Zippy",
+          "full": "Lunaluxe® Winterweight Washed Blue Zippy"
         },
         {
-          "name": "Dino Spikes",
-          "type": "Overall Tee Set",
-          "full": "Dino Spikes Overall Tee Set"
+          "name": "Lunaluxe® Winterweight Washed Blue",
+          "type": "Two-Piece Pajama Set",
+          "full": "Lunaluxe® Winterweight Washed Blue Two-Piece Pajama Set"
         },
         {
-          "name": "Sketched Stars",
-          "type": "Crewneck Sweatshirt",
-          "full": "Sketched Stars Crewneck Sweatshirt"
+          "name": "Lunaluxe® Winterweight Washed Blue",
+          "type": "Women's Pajama Henley Top",
+          "full": "Lunaluxe® Winterweight Washed Blue Women's Pajama Henley Top"
         },
         {
-          "name": "Sketched Stars",
-          "type": "Jogger",
-          "full": "Sketched Stars Jogger"
+          "name": "Lunaluxe® Winterweight Washed Blue",
+          "type": "Women's Pajama Pants",
+          "full": "Lunaluxe® Winterweight Washed Blue Women's Pajama Pants"
         },
         {
-          "name": "Cosmic Dream",
-          "type": "Flutter Crewneck",
-          "full": "Cosmic Dream Flutter Crewneck"
+          "name": "Lunaluxe® Winterweight Washed Blue",
+          "type": "Men's Henley Pajama Top",
+          "full": "Lunaluxe® Winterweight Washed Blue Men's Henley Pajama Top"
         },
         {
-          "name": "Midnight Cobalt",
-          "type": "Wide Leg Pants",
-          "full": "Midnight Cobalt Wide Leg Pants"
+          "name": "Lunaluxe® Winterweight Washed Blue",
+          "type": "Men's Pajama Jogger",
+          "full": "Lunaluxe® Winterweight Washed Blue Men's Pajama Jogger"
         },
         {
-          "name": "Dream Chaser",
-          "type": "Drop Shoulder Crewneck",
-          "full": "Dream Chaser Drop Shoulder Crewneck"
+          "name": "Lunaluxe® Winterweight Berry Patch",
+          "type": "Zippy",
+          "full": "Lunaluxe® Winterweight Berry Patch Zippy"
         },
         {
-          "name": "Cosmic Dream",
-          "type": "Legging",
-          "full": "Cosmic Dream Legging"
+          "name": "Lunaluxe® Winterweight Berry Patch",
+          "type": "Two-Piece Pajama Set",
+          "full": "Lunaluxe® Winterweight Berry Patch Two-Piece Pajama Set"
         },
         {
-          "name": "To The Moon",
-          "type": "Relaxed Tee",
-          "full": "To The Moon Relaxed Tee"
+          "name": "Lunaluxe® Winterweight Berry Patch",
+          "type": "Women's Pajama Henley Top",
+          "full": "Lunaluxe® Winterweight Berry Patch Women's Pajama Henley Top"
         },
         {
-          "name": "Frosted Sky",
-          "type": "Waffle Raglan Tee",
-          "full": "Frosted Sky Waffle Raglan Tee"
+          "name": "Lunaluxe® Winterweight Berry Patch",
+          "type": "Women's Pajama Pants",
+          "full": "Lunaluxe® Winterweight Berry Patch Women's Pajama Pants"
         },
         {
-          "name": "Peachy Pop",
-          "type": "Waffle Peplum Top",
-          "full": "Peachy Pop Waffle Peplum Top"
+          "name": "Lunaluxe® Winterweight Berry Patch",
+          "type": "Luxe Bow Headband",
+          "full": "Lunaluxe® Winterweight Berry Patch Luxe Bow Headband"
         },
         {
-          "name": "Stellar Garden Floral",
-          "type": "Drop Shoulder Crewneck",
-          "full": "Stellar Garden Floral Drop Shoulder Crewneck"
+          "name": "Lunaluxe® Winterweight Deep Pine",
+          "type": "Zippy",
+          "full": "Lunaluxe® Winterweight Deep Pine Zippy"
         },
         {
-          "name": "Stellar Garden",
-          "type": "Legging",
-          "full": "Stellar Garden Legging"
+          "name": "Lunaluxe® Winterweight Deep Pine",
+          "type": "Two-Piece Pajama Set",
+          "full": "Lunaluxe® Winterweight Deep Pine Two-Piece Pajama Set"
         },
         {
-          "name": "Midnight Plaid",
-          "type": "Shacket",
-          "full": "Midnight Plaid Shacket"
+          "name": "Lunaluxe® Winterweight Deep Pine",
+          "type": "Men's Henley Pajama Top",
+          "full": "Lunaluxe® Winterweight Deep Pine Men's Henley Pajama Top"
         },
         {
-          "name": "Stellar Garden",
-          "type": "Twirl Dress",
-          "full": "Stellar Garden Twirl Dress"
-        },
-        {
-          "name": "Stellar Garden",
-          "type": "Twirl Dress with Bodysuit",
-          "full": "Stellar Garden Twirl Dress with Bodysuit"
-        },
-        {
-          "name": "Far Out",
-          "type": "Crewneck Sweatshirt",
-          "full": "Far Out Crewneck Sweatshirt"
-        },
-        {
-          "name": "Astrosaurus",
-          "type": "Relaxed Tee",
-          "full": "Astrosaurus Relaxed Tee"
-        },
-        {
-          "name": "Electric Stripe",
-          "type": "Henley Tee",
-          "full": "Electric Stripe Henley Tee"
-        },
-        {
-          "name": "Sketched Stars",
-          "type": "Easy Jogger Set",
-          "full": "Sketched Stars Easy Jogger Set"
-        },
-        {
-          "name": "Stellar Garden",
-          "type": "3 Pack Girl's Brief Underwear",
-          "full": "Stellar Garden 3 Pack Girl's Brief Underwear"
-        },
-        {
-          "name": "Far Out",
-          "type": "3 Pack Boy's Boxer Brief Underwear",
-          "full": "Far Out 3 Pack Boy's Boxer Brief Underwear"
+          "name": "Lunaluxe® Winterweight Deep Pine",
+          "type": "Men's Pajama Jogger",
+          "full": "Lunaluxe® Winterweight Deep Pine Men's Pajama Jogger"
         }
       ],
-      "snipe_targets": [],
-      "raw_item_count": 22,
+      "snipe_targets": [
+        {
+          "keyword": "lunaluxe® winterweight washed blue zippy",
+          "priority": "NORMAL"
+        },
+        {
+          "keyword": "lunaluxe® winterweight washed blue two-piece pajama set",
+          "priority": "NORMAL"
+        },
+        {
+          "keyword": "lunaluxe® winterweight berry patch zippy",
+          "priority": "NORMAL"
+        },
+        {
+          "keyword": "lunaluxe® winterweight berry patch two-piece pajama set",
+          "priority": "NORMAL"
+        },
+        {
+          "keyword": "lunaluxe® winterweight deep pine zippy",
+          "priority": "NORMAL"
+        },
+        {
+          "keyword": "lunaluxe® winterweight deep pine two-piece pajama set",
+          "priority": "NORMAL"
+        }
+      ],
+      "raw_item_count": 15,
       "parse_strategy": "found"
     }
   ]
