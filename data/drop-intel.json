@@ -1,117 +1,167 @@
 {
-  "scraped_at": "2026-12-13T06:44:32.517Z",
+  "scraped_at": "2026-12-15T08:18:06.214Z",
   "drops": [
     {
       "name": "Coming Soon",
-      "date": "2026-12-13",
+      "date": "2026-12-15",
       "time_local": "9am",
       "timezone": "PT",
       "drop_hour": 9,
       "drop_min": 0,
       "items": [
         {
-          "name": "Lunaluxe® Winterweight Washed Blue",
+          "name": "Wild Side",
           "type": "Zippy",
-          "full": "Lunaluxe® Winterweight Washed Blue Zippy"
+          "full": "Wild Side Zippy"
         },
         {
-          "name": "Lunaluxe® Winterweight Washed Blue",
+          "name": "Wild Side",
           "type": "Two-Piece Pajama Set",
-          "full": "Lunaluxe® Winterweight Washed Blue Two-Piece Pajama Set"
+          "full": "Wild Side Two-Piece Pajama Set"
         },
         {
-          "name": "Lunaluxe® Winterweight Washed Blue",
-          "type": "Women's Pajama Henley Top",
-          "full": "Lunaluxe® Winterweight Washed Blue Women's Pajama Henley Top"
+          "name": "Auburn Red",
+          "type": "Puff Sleeve Tee",
+          "full": "Auburn Red Puff Sleeve Tee"
         },
         {
-          "name": "Lunaluxe® Winterweight Washed Blue",
-          "type": "Women's Pajama Pants",
-          "full": "Lunaluxe® Winterweight Washed Blue Women's Pajama Pants"
+          "name": "Wild Side",
+          "type": "Skirt Overall Dress",
+          "full": "Wild Side Skirt Overall Dress"
         },
         {
-          "name": "Lunaluxe® Winterweight Washed Blue",
-          "type": "Men's Henley Pajama Top",
-          "full": "Lunaluxe® Winterweight Washed Blue Men's Henley Pajama Top"
+          "name": "Midwash Blue",
+          "type": "Wide Leg Denim Pant",
+          "full": "Midwash Blue Wide Leg Denim Pant"
         },
         {
-          "name": "Lunaluxe® Winterweight Washed Blue",
-          "type": "Men's Pajama Jogger",
-          "full": "Lunaluxe® Winterweight Washed Blue Men's Pajama Jogger"
+          "name": "Wild Side",
+          "type": "Overall Tee Set",
+          "full": "Wild Side Overall Tee Set"
         },
         {
-          "name": "Lunaluxe® Winterweight Berry Patch",
+          "name": "Wild Side",
+          "type": "Double Flutter Tee",
+          "full": "Wild Side Double Flutter Tee"
+        },
+        {
+          "name": "Wild Side",
+          "type": "Flare Zip Hoodie",
+          "full": "Wild Side Flare Zip Hoodie"
+        },
+        {
+          "name": "Race Day",
           "type": "Zippy",
-          "full": "Lunaluxe® Winterweight Berry Patch Zippy"
+          "full": "Race Day Zippy"
         },
         {
-          "name": "Lunaluxe® Winterweight Berry Patch",
+          "name": "Race Day",
           "type": "Two-Piece Pajama Set",
-          "full": "Lunaluxe® Winterweight Berry Patch Two-Piece Pajama Set"
+          "full": "Race Day Two-Piece Pajama Set"
         },
         {
-          "name": "Lunaluxe® Winterweight Berry Patch",
-          "type": "Women's Pajama Henley Top",
-          "full": "Lunaluxe® Winterweight Berry Patch Women's Pajama Henley Top"
+          "name": "Race Day",
+          "type": "Relaxed Pocket Tee",
+          "full": "Race Day Relaxed Pocket Tee"
         },
         {
-          "name": "Lunaluxe® Winterweight Berry Patch",
+          "name": "Race Day",
+          "type": "Overall Tee Set",
+          "full": "Race Day Overall Tee Set"
+        },
+        {
+          "name": "Race Day",
+          "type": "Pullover Hoodie",
+          "full": "Race Day Pullover Hoodie"
+        },
+        {
+          "name": "Wild Side",
+          "type": "Women's Pajama Top",
+          "full": "Wild Side Women's Pajama Top"
+        },
+        {
+          "name": "Wild Side",
           "type": "Women's Pajama Pants",
-          "full": "Lunaluxe® Winterweight Berry Patch Women's Pajama Pants"
+          "full": "Wild Side Women's Pajama Pants"
         },
         {
-          "name": "Lunaluxe® Winterweight Berry Patch",
+          "name": "Wild Side",
+          "type": "Women's Sleep Shirt",
+          "full": "Wild Side Women's Sleep Shirt"
+        },
+        {
+          "name": "Wild Side",
+          "type": "Large Cloud Blanket®",
+          "full": "Wild Side Large Cloud Blanket®"
+        },
+        {
+          "name": "Wild Side",
+          "type": "Swaddle & Luxe Bow Headband Set",
+          "full": "Wild Side Swaddle & Luxe Bow Headband Set"
+        },
+        {
+          "name": "Wild Side",
           "type": "Luxe Bow Headband",
-          "full": "Lunaluxe® Winterweight Berry Patch Luxe Bow Headband"
+          "full": "Wild Side Luxe Bow Headband"
         },
         {
-          "name": "Lunaluxe® Winterweight Deep Pine",
-          "type": "Zippy",
-          "full": "Lunaluxe® Winterweight Deep Pine Zippy"
+          "name": "Race Day",
+          "type": "Women's Pajama Pants",
+          "full": "Race Day Women's Pajama Pants"
         },
         {
-          "name": "Lunaluxe® Winterweight Deep Pine",
-          "type": "Two-Piece Pajama Set",
-          "full": "Lunaluxe® Winterweight Deep Pine Two-Piece Pajama Set"
+          "name": "Race Day",
+          "type": "Men's Pajama Top",
+          "full": "Race Day Men's Pajama Top"
         },
         {
-          "name": "Lunaluxe® Winterweight Deep Pine",
-          "type": "Men's Henley Pajama Top",
-          "full": "Lunaluxe® Winterweight Deep Pine Men's Henley Pajama Top"
+          "name": "Race Day",
+          "type": "Men's Pajama Pants",
+          "full": "Race Day Men's Pajama Pants"
         },
         {
-          "name": "Lunaluxe® Winterweight Deep Pine",
-          "type": "Men's Pajama Jogger",
-          "full": "Lunaluxe® Winterweight Deep Pine Men's Pajama Jogger"
+          "name": "Race Day",
+          "type": "Large Cloud Blanket®",
+          "full": "Race Day Large Cloud Blanket®"
+        },
+        {
+          "name": "Race Day",
+          "type": "Fitted Crib Sheet",
+          "full": "Race Day Fitted Crib Sheet"
+        },
+        {
+          "name": "Race Day",
+          "type": "Swaddle & Beanie Set",
+          "full": "Race Day Swaddle & Beanie Set"
         }
       ],
       "snipe_targets": [
         {
-          "keyword": "lunaluxe® winterweight washed blue zippy",
+          "keyword": "wild side zippy",
           "priority": "NORMAL"
         },
         {
-          "keyword": "lunaluxe® winterweight washed blue two-piece pajama set",
+          "keyword": "wild side two-piece pajama set",
           "priority": "NORMAL"
         },
         {
-          "keyword": "lunaluxe® winterweight berry patch zippy",
+          "keyword": "race day zippy",
           "priority": "NORMAL"
         },
         {
-          "keyword": "lunaluxe® winterweight berry patch two-piece pajama set",
+          "keyword": "race day two-piece pajama set",
           "priority": "NORMAL"
         },
         {
-          "keyword": "lunaluxe® winterweight deep pine zippy",
-          "priority": "NORMAL"
+          "keyword": "wild side large cloud blanket®",
+          "priority": "HIGH"
         },
         {
-          "keyword": "lunaluxe® winterweight deep pine two-piece pajama set",
-          "priority": "NORMAL"
+          "keyword": "race day large cloud blanket®",
+          "priority": "HIGH"
         }
       ],
-      "raw_item_count": 15,
+      "raw_item_count": 25,
       "parse_strategy": "found"
     }
   ]
